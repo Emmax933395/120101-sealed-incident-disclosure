@@ -1,0 +1,32 @@
+[
+  {
+    "id": "narrow",
+    "recipient": "review-4",
+    "scope": [
+      "s1"
+    ],
+    "at": 4
+  },
+  {
+    "id": "wide",
+    "recipient": "review-4",
+    "scope": [
+      "s1",
+      "s2"
+    ],
+    "at": 8
+  },
+  {
+    "id": "rotation",
+    "org": "archive",
+    "from_holder": "archive-old",
+    "to_holder": "archive-new",
+    "at": 11
+  },
+  {
+    "id": "withdraw-s2",
+    "segment": "s2",
+    "version": 1,
+    "at": 12
+  }
+]

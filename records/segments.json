@@ -1,0 +1,24 @@
+[
+  {
+    "id": "s1",
+    "case": "audit-x",
+    "version": 1,
+    "owner": "sponsor",
+    "synthetic_text": "internal analysis review note"
+  },
+  {
+    "id": "s2",
+    "case": "audit-x",
+    "version": 1,
+    "owner": "sponsor",
+    "synthetic_text": "synthetic unrelated description"
+  },
+  {
+    "id": "s2-v2",
+    "case": "audit-x",
+    "segment": "s2",
+    "version": 2,
+    "owner": "sponsor",
+    "synthetic_text": "synthetic revised description"
+  }
+]

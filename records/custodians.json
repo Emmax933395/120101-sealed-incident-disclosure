@@ -1,0 +1,28 @@
+[
+  {
+    "id": "role-a",
+    "org": "archive",
+    "holder": "archive-old",
+    "successor": "archive-new"
+  },
+  {
+    "id": "role-b",
+    "org": "sponsor",
+    "holder": "sponsor"
+  },
+  {
+    "id": "role-c",
+    "org": "safety",
+    "holder": "analyst"
+  },
+  {
+    "id": "policy",
+    "threshold": 2,
+    "required": [
+      "archive"
+    ],
+    "signature": "Ed25519",
+    "encryption": "AES-256-GCM",
+    "room_max_minutes": 20
+  }
+]
