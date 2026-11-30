@@ -1,12 +1,3 @@
-.env
-*.key
-*.pem
+# 本地演练案卷目录（含独立持钥入口与请求工作区），不纳入版本管理
+vault-data/
 node_modules/
-.venv/
-venv/
-dist/
-build/
-coverage/
-__pycache__/
-*.py[cod]
-.DS_Store
